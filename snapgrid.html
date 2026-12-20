@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SnapGrid — Free High-Resolution Photography</title>
+  <meta
+    name="description"
+    content="A simple Unsplash-inspired photo gallery for discovering free photography."
+  />
+  <link rel="stylesheet" href="snapgrid.css" />
+</head>
+<body>
+
+  <!-- HEADER, HERO SECTION, LOGIN & SIGNUP MODALS -->
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="SnapGrid home">
+        <svg class="brand-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="4" fill="#111111" />
+          <path d="M9 7h6v3H9zM6 12h3v3h6v-3h3v6H6z" fill="#ffffff" />
+        </svg>
+        <span class="brand-name">SnapGrid</span>
+      </a>
+
+      <form class="header-search" action="#gallery" method="get" role="search">
+        <label for="nav-search" class="sr-only">Search photos</label>
+        <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2" />
+          <line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        <input
+          id="nav-search"
+          type="search"
+          name="q"
+          placeholder="Search high-resolution images"
+        />
+      </form>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#top">Home</a>
+        <a href="#gallery">Photos</a>
+        <a href="#about">About</a>
+        <a href="#authors">Authors</a>
+        <a href="#contact">Contact</a>
+        <span class="nav-divider" aria-hidden="true"></span>
+        <a href="#contact" class="btn btn-outline nav-submit">Submit a photo</a>
+        <a href="#login" class="nav-login">Log in</a>
+        <a href="#signup" class="btn btn-primary nav-signup">Sign up</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Featured photography banner">
+      <img
+        src="snapgrid-images/hero-mountains.jpg"
+        alt="Misty alpine mountain peaks glowing at sunrise above a pine valley"
+        class="hero-bg"
+      />
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <p class="hero-eyebrow">The internet's source for simple visuals</p>
+        <h1>SnapGrid</h1>
+        <p class="hero-subtitle">
+          Curated, high-resolution photography shared freely by independent
+          creators around the world. Click any photo to inspect its full details.
+        </p>
+
+        <form class="hero-search" action="#gallery" method="get" role="search">
+          <label for="hero-search-input" class="sr-only">Search free high-resolution photos</label>
+          <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2" />
+            <line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+          <input
+            id="hero-search-input"
+            type="search"
+            name="q"
+            placeholder="Search mountains, architecture, coffee, ocean..."
+          />
+          <button type="submit" class="btn btn-primary">Search</button>
+        </form>
+
+        <div class="trending-tags" aria-label="Trending categories">
+          <span>Trending:</span>
+          <a href="#gallery">Nature</a>
+          <a href="#gallery">Street</a>
+          <a href="#gallery">Architecture</a>
+          <a href="#gallery">Lifestyle</a>
+          <a href="#gallery">Minimal</a>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Login & Signup Modals -->
+    <div id="login" class="modal" role="dialog" aria-modal="true" aria-labelledby="login-title">
+      <a href="#top" class="modal-backdrop" aria-label="Close modal"></a>
+      <div class="modal-card auth-card">
+        <a href="#top" class="modal-close" aria-label="Close login modal">&times;</a>
+        <div class="auth-header">
+          <svg class="brand-icon" viewBox="0 0 24 24" width="32" height="32" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="4" fill="#111111" />
+            <path d="M9 7h6v3H9zM6 12h3v3h6v-3h3v6H6z" fill="#ffffff" />
+          </svg>
+          <h3 id="login-title">Log in</h3>
+          <p>Welcome back to SnapGrid.</p>
+        </div>
+
+        <form class="auth-form" action="#top" method="post">
+          <div class="form-group">
+            <label for="login-email">Email address</label>
+            <input id="login-email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="login-password">Password</label>
+            <input id="login-password" name="password" type="password" placeholder="Enter your password" required />
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Log in</button>
+        </form>
+
+        <p class="auth-switch">
+          Don't have an account? <a href="#signup">Sign up</a>
+        </p>
+      </div>
+    </div>
+
+    <div id="signup" class="modal" role="dialog" aria-modal="true" aria-labelledby="signup-title">
+      <a href="#top" class="modal-backdrop" aria-label="Close modal"></a>
+      <div class="modal-card auth-card">
+        <a href="#top" class="modal-close" aria-label="Close sign up modal">&times;</a>
+        <div class="auth-header">
+          <svg class="brand-icon" viewBox="0 0 24 24" width="32" height="32" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="4" fill="#111111" />
+            <path d="M9 7h6v3H9zM6 12h3v3h6v-3h3v6H6z" fill="#ffffff" />
+          </svg>
+          <h3 id="signup-title">Join SnapGrid</h3>
+          <p>Create a free account to save and share photos.</p>
+        </div>
+
+        <form class="auth-form" action="#top" method="post">
+          <div class="form-group">
+            <label for="signup-name">Full name</label>
+            <input id="signup-name" name="name" type="text" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="signup-email">Email address</label>
+            <input id="signup-email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="signup-password">Password</label>
+            <input id="signup-password" name="password" type="password" placeholder="Create a password" minlength="6" required />
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Sign up</button>
+        </form>
+
+        <p class="auth-switch">
+          Already have an account? <a href="#login">Log in</a>
+        </p>
+      </div>
+    </div>
+
+
+
+
+</body>
+</html>
