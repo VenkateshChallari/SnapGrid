@@ -164,6 +164,488 @@
         </p>
       </div>
     </div>
+<!-- CATEGORY BAR, PHOTOS & PHOTO DETAIL MODALS-->
+
+    <!-- Category Bar -->
+    <div class="category-bar">
+      <div class="container category-list" role="navigation" aria-label="Photo categories">
+        <a href="#gallery" class="category-link active">Editorial</a>
+        <a href="#gallery" class="category-link">Nature</a>
+        <a href="#gallery" class="category-link">Street</a>
+        <a href="#gallery" class="category-link">Architecture</a>
+        <a href="#gallery" class="category-link">Oceans</a>
+        <a href="#gallery" class="category-link">Desert</a>
+        <a href="#gallery" class="category-link">Minimal</a>
+        <a href="#gallery" class="category-link">Coffee</a>
+      </div>
+    </div>
+
+    <!-- Image Gallery & Details Section -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Featured Photos</h2>
+            <p class="section-lead">
+              Select any image to open its full preview, camera specs, dimensions, and license details.
+            </p>
+          </div>
+          <span class="badge-count">6 curated photographs</span>
+        </div>
+
+        <div class="masonry-grid">
+          <!-- Photo 1: Rainy Tokyo Street -->
+          <article class="photo-card">
+            <a href="#photo-1" class="photo-link" aria-label="View details for Rainy Lantern Street">
+              <img
+                src="snapgrid-images/photo-city.jpg"
+                alt="Quiet rainy street in Tokyo at blue hour with lantern reflections on wet pavement"
+                loading="lazy"
+              />
+              <span class="photo-hover-label">View Details</span>
+            </a>
+            <div class="photo-meta">
+              <div class="photo-meta-top">
+                <h3 class="photo-title"><a href="#photo-1">Rainy Lantern Street</a></h3>
+                <span class="photo-category">Street</span>
+              </div>
+              <p class="photo-author">By <a href="#authors">Kenji Sato</a> · Tokyo, Japan</p>
+              <dl class="photo-quick-specs">
+                <div>
+                  <dt>Camera</dt>
+                  <dd>Sony A7 IV</dd>
+                </div>
+                <div>
+                  <dt>Size</dt>
+                  <dd>1152 × 864</dd>
+                </div>
+                <div>
+                  <dt>Likes</dt>
+                  <dd>1,284</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Photo 2: Aerial Turquoise Ocean -->
+          <article class="photo-card">
+            <a href="#photo-2" class="photo-link" aria-label="View details for Black Sand Tide">
+              <img
+                src="snapgrid-images/photo-ocean.jpg"
+                alt="Aerial view of turquoise ocean waves foaming onto dark volcanic sand"
+                loading="lazy"
+              />
+              <span class="photo-hover-label">View Details</span>
+            </a>
+            <div class="photo-meta">
+              <div class="photo-meta-top">
+                <h3 class="photo-title"><a href="#photo-2">Black Sand Tide</a></h3>
+                <span class="photo-category">Nature</span>
+              </div>
+              <p class="photo-author">By <a href="#authors">Maya Patel</a> · Vik, Iceland</p>
+              <dl class="photo-quick-specs">
+                <div>
+                  <dt>Camera</dt>
+                  <dd>DJI Mavic 3</dd>
+                </div>
+                <div>
+                  <dt>Size</dt>
+                  <dd>864 × 1152</dd>
+                </div>
+                <div>
+                  <dt>Likes</dt>
+                  <dd>2,045</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Photo 3: Minimalist Architecture -->
+          <article class="photo-card">
+            <a href="#photo-3" class="photo-link" aria-label="View details for White Curve Pavilion">
+              <img
+                src="snapgrid-images/photo-architecture.jpg"
+                alt="Curved white modern concrete architecture against a deep blue sky"
+                loading="lazy"
+              />
+              <span class="photo-hover-label">View Details</span>
+            </a>
+            <div class="photo-meta">
+              <div class="photo-meta-top">
+                <h3 class="photo-title"><a href="#photo-3">White Curve Pavilion</a></h3>
+                <span class="photo-category">Architecture</span>
+              </div>
+              <p class="photo-author">By <a href="#authors">Daniel Brooks</a> · Valencia, Spain</p>
+              <dl class="photo-quick-specs">
+                <div>
+                  <dt>Camera</dt>
+                  <dd>Canon EOS R5</dd>
+                </div>
+                <div>
+                  <dt>Size</dt>
+                  <dd>864 × 1152</dd>
+                </div>
+                <div>
+                  <dt>Likes</dt>
+                  <dd>973</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Photo 4: Morning Pour-Over Coffee -->
+          <article class="photo-card">
+            <a href="#photo-4" class="photo-link" aria-label="View details for Morning Pour-Over">
+              <img
+                src="snapgrid-images/photo-coffee.jpg"
+                alt="Ceramic cup of pour-over coffee beside an open notebook on a sunlit oak table"
+                loading="lazy"
+              />
+              <span class="photo-hover-label">View Details</span>
+            </a>
+            <div class="photo-meta">
+              <div class="photo-meta-top">
+                <h3 class="photo-title"><a href="#photo-4">Morning Pour-Over</a></h3>
+                <span class="photo-category">Lifestyle</span>
+              </div>
+              <p class="photo-author">By <a href="#authors">Clara Lind</a> · Copenhagen, Denmark</p>
+              <dl class="photo-quick-specs">
+                <div>
+                  <dt>Camera</dt>
+                  <dd>Fujifilm X-T5</dd>
+                </div>
+                <div>
+                  <dt>Size</dt>
+                  <dd>1024 × 1024</dd>
+                </div>
+                <div>
+                  <dt>Likes</dt>
+                  <dd>812</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Photo 5: Misty Redwood Forest -->
+          <article class="photo-card">
+            <a href="#photo-5" class="photo-link" aria-label="View details for Sunlit Redwood Fog">
+              <img
+                src="snapgrid-images/photo-forest.jpg"
+                alt="Golden sunbeams piercing through tall redwood trees covered in morning fog"
+                loading="lazy"
+              />
+              <span class="photo-hover-label">View Details</span>
+            </a>
+            <div class="photo-meta">
+              <div class="photo-meta-top">
+                <h3 class="photo-title"><a href="#photo-5">Sunlit Redwood Fog</a></h3>
+                <span class="photo-category">Nature</span>
+              </div>
+              <p class="photo-author">By <a href="#authors">Clara Lind</a> · Oregon, USA</p>
+              <dl class="photo-quick-specs">
+                <div>
+                  <dt>Camera</dt>
+                  <dd>Nikon Z7 II</dd>
+                </div>
+                <div>
+                  <dt>Size</dt>
+                  <dd>1152 × 864</dd>
+                </div>
+                <div>
+                  <dt>Likes</dt>
+                  <dd>1,620</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Photo 6: Desert Sand Dunes -->
+          <article class="photo-card">
+            <a href="#photo-6" class="photo-link" aria-label="View details for Terracotta Dunes">
+              <img
+                src="snapgrid-images/photo-desert.jpg"
+                alt="Sweeping desert sand dunes at sunset with curved ridges and deep shadows"
+                loading="lazy"
+              />
+              <span class="photo-hover-label">View Details</span>
+            </a>
+            <div class="photo-meta">
+              <div class="photo-meta-top">
+                <h3 class="photo-title"><a href="#photo-6">Terracotta Dunes</a></h3>
+                <span class="photo-category">Desert</span>
+              </div>
+              <p class="photo-author">By <a href="#authors">Maya Patel</a> · Sossusvlei, Namibia</p>
+              <dl class="photo-quick-specs">
+                <div>
+                  <dt>Camera</dt>
+                  <dd>Sony A7R V</dd>
+                </div>
+                <div>
+                  <dt>Size</dt>
+                  <dd>1152 × 864</dd>
+                </div>
+                <div>
+                  <dt>Likes</dt>
+                  <dd>1,409</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo detail modals -->
+    <div id="photo-hero" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-hero">
+      <a href="#gallery" class="modal-backdrop" aria-label="Close modal"></a>
+      <div class="modal-card">
+        <a href="#gallery" class="modal-close" aria-label="Close photo details">&times;</a>
+        <div class="modal-media">
+          <img src="snapgrid-images/hero-mountains.jpg" alt="Misty alpine mountain peaks at sunrise" />
+        </div>
+        <div class="modal-body">
+          <p class="modal-tag">Photo of the Day · Landscape</p>
+          <h3 id="modal-title-hero">Alpine Sunrise</h3>
+          <p class="modal-author">By <strong>Clara Lind</strong> · Dolomites, Italy</p>
+          <p class="modal-desc">
+            First golden light spilling over jagged alpine peaks while low valley fog still softens the pine forest below.
+          </p>
+          <dl class="exif-grid">
+            <div><dt>Camera</dt><dd>Nikon Z7 II</dd></div>
+            <div><dt>Lens</dt><dd>24–70mm f/2.8</dd></div>
+            <div><dt>Aperture</dt><dd>f/8.0</dd></div>
+            <div><dt>Shutter</dt><dd>1/160 s</dd></div>
+            <div><dt>ISO</dt><dd>100</dd></div>
+            <div><dt>Dimensions</dt><dd>1344 × 756 px</dd></div>
+          </dl>
+          <div class="modal-actions">
+            <span class="license-note">Free to use under the SnapGrid License</span>
+            <a href="snapgrid-images/hero-mountains.jpg" download class="btn btn-primary">Download JPG</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="photo-1" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-1">
+      <a href="#gallery" class="modal-backdrop" aria-label="Close modal"></a>
+      <div class="modal-card">
+        <a href="#gallery" class="modal-close" aria-label="Close photo details">&times;</a>
+        <div class="modal-media">
+          <img src="snapgrid-images/photo-city.jpg" alt="Quiet rainy street in Tokyo at blue hour" />
+        </div>
+        <div class="modal-body">
+          <p class="modal-tag">Street · Night</p>
+          <h3 id="modal-title-1">Rainy Lantern Street</h3>
+          <p class="modal-author">By <strong>Kenji Sato</strong> · Tokyo, Japan</p>
+          <p class="modal-desc">
+            Captured right after an evening downpour as warm paper lanterns reflected cleanly along the narrow cobblestone alley.
+          </p>
+          <dl class="exif-grid">
+            <div><dt>Camera</dt><dd>Sony A7 IV</dd></div>
+            <div><dt>Lens</dt><dd>35mm f/1.4 GM</dd></div>
+            <div><dt>Aperture</dt><dd>f/2.0</dd></div>
+            <div><dt>Shutter</dt><dd>1/80 s</dd></div>
+            <div><dt>ISO</dt><dd>800</dd></div>
+            <div><dt>Dimensions</dt><dd>1152 × 864 px</dd></div>
+          </dl>
+          <div class="modal-actions">
+            <span class="license-note">Free to use under the SnapGrid License</span>
+            <a href="snapgrid-images/photo-city.jpg" download class="btn btn-primary">Download JPG</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="photo-2" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-2">
+      <a href="#gallery" class="modal-backdrop" aria-label="Close modal"></a>
+      <div class="modal-card">
+        <a href="#gallery" class="modal-close" aria-label="Close photo details">&times;</a>
+        <div class="modal-media">
+          <img src="snapgrid-images/photo-ocean.jpg" alt="Aerial view of turquoise ocean waves on black sand" />
+        </div>
+        <div class="modal-body">
+          <p class="modal-tag">Nature · Aerial</p>
+          <h3 id="modal-title-2">Black Sand Tide</h3>
+          <p class="modal-author">By <strong>Maya Patel</strong> · Vik, Iceland</p>
+          <p class="modal-desc">
+            Top-down drone frame highlighting the quiet contrast between lacy sea foam, clear turquoise water, and dark basalt sand.
+          </p>
+          <dl class="exif-grid">
+            <div><dt>Camera</dt><dd>DJI Mavic 3</dd></div>
+            <div><dt>Lens</dt><dd>24mm Equiv.</dd></div>
+            <div><dt>Aperture</dt><dd>f/5.6</dd></div>
+            <div><dt>Shutter</dt><dd>1/400 s</dd></div>
+            <div><dt>ISO</dt><dd>100</dd></div>
+            <div><dt>Dimensions</dt><dd>864 × 1152 px</dd></div>
+          </dl>
+          <div class="modal-actions">
+            <span class="license-note">Free to use under the SnapGrid License</span>
+            <a href="snapgrid-images/photo-ocean.jpg" download class="btn btn-primary">Download JPG</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="photo-3" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-3">
+      <a href="#gallery" class="modal-backdrop" aria-label="Close modal"></a>
+      <div class="modal-card">
+        <a href="#gallery" class="modal-close" aria-label="Close photo details">&times;</a>
+        <div class="modal-media">
+          <img src="snapgrid-images/photo-architecture.jpg" alt="Minimalist curved white architecture against blue sky" />
+        </div>
+        <div class="modal-body">
+          <p class="modal-tag">Architecture · Minimal</p>
+          <h3 id="modal-title-3">White Curve Pavilion</h3>
+          <p class="modal-author">By <strong>Daniel Brooks</strong> · Valencia, Spain</p>
+          <p class="modal-desc">
+            Clean midday light carving sharp shadows across smooth concrete curves against an uninterrupted Mediterranean sky.
+          </p>
+          <dl class="exif-grid">
+            <div><dt>Camera</dt><dd>Canon EOS R5</dd></div>
+            <div><dt>Lens</dt><dd>50mm f/1.8</dd></div>
+            <div><dt>Aperture</dt><dd>f/9.0</dd></div>
+            <div><dt>Shutter</dt><dd>1/1000 s</dd></div>
+            <div><dt>ISO</dt><dd>100</dd></div>
+            <div><dt>Dimensions</dt><dd>864 × 1152 px</dd></div>
+          </dl>
+          <div class="modal-actions">
+            <span class="license-note">Free to use under the SnapGrid License</span>
+            <a href="snapgrid-images/photo-architecture.jpg" download class="btn btn-primary">Download JPG</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="photo-4" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-4">
+      <a href="#gallery" class="modal-backdrop" aria-label="Close modal"></a>
+      <div class="modal-card">
+        <a href="#gallery" class="modal-close" aria-label="Close photo details">&times;</a>
+        <div class="modal-media">
+          <img src="snapgrid-images/photo-coffee.jpg" alt="Ceramic pour-over coffee beside notebook on oak table" />
+        </div>
+        <div class="modal-body">
+          <p class="modal-tag">Lifestyle · Minimal</p>
+          <h3 id="modal-title-4">Morning Pour-Over</h3>
+          <p class="modal-author">By <strong>Clara Lind</strong> · Copenhagen, Denmark</p>
+          <p class="modal-desc">
+            A calm Sunday morning desk setup lit by soft window shadows, pairing handmade stoneware with a blank paper journal.
+          </p>
+          <dl class="exif-grid">
+            <div><dt>Camera</dt><dd>Fujifilm X-T5</dd></div>
+            <div><dt>Lens</dt><dd>35mm f/2</dd></div>
+            <div><dt>Aperture</dt><dd>f/4.0</dd></div>
+            <div><dt>Shutter</dt><dd>1/125 s</dd></div>
+            <div><dt>ISO</dt><dd>250</dd></div>
+            <div><dt>Dimensions</dt><dd>1024 × 1024 px</dd></div>
+          </dl>
+          <div class="modal-actions">
+            <span class="license-note">Free to use under the SnapGrid License</span>
+            <a href="snapgrid-images/photo-coffee.jpg" download class="btn btn-primary">Download JPG</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="photo-5" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-5">
+      <a href="#gallery" class="modal-backdrop" aria-label="Close modal"></a>
+      <div class="modal-card">
+        <a href="#gallery" class="modal-close" aria-label="Close photo details">&times;</a>
+        <div class="modal-media">
+          <img src="snapgrid-images/photo-forest.jpg" alt="Sunbeams piercing through foggy redwood forest" />
+        </div>
+        <div class="modal-body">
+          <p class="modal-tag">Nature · Forest</p>
+          <h3 id="modal-title-5">Sunlit Redwood Fog</h3>
+          <p class="modal-author">By <strong>Clara Lind</strong> · Oregon, USA</p>
+          <p class="modal-desc">
+            Early morning mist drifting between ancient coastal redwoods, catching warm shafts of sunlight above a carpet of ferns.
+          </p>
+          <dl class="exif-grid">
+            <div><dt>Camera</dt><dd>Nikon Z7 II</dd></div>
+            <div><dt>Lens</dt><dd>24–70mm f/4</dd></div>
+            <div><dt>Aperture</dt><dd>f/6.3</dd></div>
+            <div><dt>Shutter</dt><dd>1/100 s</dd></div>
+            <div><dt>ISO</dt><dd>200</dd></div>
+            <div><dt>Dimensions</dt><dd>1152 × 864 px</dd></div>
+          </dl>
+          <div class="modal-actions">
+            <span class="license-note">Free to use under the SnapGrid License</span>
+            <a href="snapgrid-images/photo-forest.jpg" download class="btn btn-primary">Download JPG</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="photo-6" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-6">
+      <a href="#gallery" class="modal-backdrop" aria-label="Close modal"></a>
+      <div class="modal-card">
+        <a href="#gallery" class="modal-close" aria-label="Close photo details">&times;</a>
+        <div class="modal-media">
+          <img src="snapgrid-images/photo-desert.jpg" alt="Desert sand dunes at sunset with curved ridges" />
+        </div>
+        <div class="modal-body">
+          <p class="modal-tag">Desert · Landscape</p>
+          <h3 id="modal-title-6">Terracotta Dunes</h3>
+          <p class="modal-author">By <strong>Maya Patel</strong> · Sossusvlei, Namibia</p>
+          <p class="modal-desc">
+            Low late-afternoon light splitting towering dunes cleanly into glowing terracotta slopes and cool violet shadows.
+          </p>
+          <dl class="exif-grid">
+            <div><dt>Camera</dt><dd>Sony A7R V</dd></div>
+            <div><dt>Lens</dt><dd>70–200mm f/4</dd></div>
+            <div><dt>Aperture</dt><dd>f/8.0</dd></div>
+            <div><dt>Shutter</dt><dd>1/500 s</dd></div>
+            <div><dt>ISO</dt><dd>125</dd></div>
+            <div><dt>Dimensions</dt><dd>1152 × 864 px</dd></div>
+          </dl>
+          <div class="modal-actions">
+            <span class="license-note">Free to use under the SnapGrid License</span>
+            <a href="snapgrid-images/photo-desert.jpg" download class="btn btn-primary">Download JPG</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="section-eyebrow">About SnapGrid</p>
+            <h2>Photography open to everyone.</h2>
+            <p>
+              Built with clean, lightweight design, the platform keeps the focus
+              strictly on the photographs, the stories behind each frame, and the
+              independent creators who share them.
+            </p>
+            <p>
+              SnapGrid is a simple, community-driven photography library inspired by
+              Unsplash. Every image is curated for clarity, honesty, and natural light —
+              free to download and use in personal or commercial projects.
+            </p>
+          </div>
+
+          <div class="stats-grid" aria-label="Platform highlights">
+            <div class="stat-card">
+              <strong class="stat-value">12,400+</strong>
+              <span class="stat-label">Free High-Res Photos</span>
+            </div>
+            <div class="stat-card">
+              <strong class="stat-value">840+</strong>
+              <span class="stat-label">Contributing Authors</span>
+            </div>
+            <div class="stat-card">
+              <strong class="stat-value">1.8M</strong>
+              <span class="stat-label">Monthly Downloads</span>
+            </div>
+            <div class="stat-card">
+              <strong class="stat-value">100%</strong>
+              <span class="stat-label">Free License</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
 
 
 
