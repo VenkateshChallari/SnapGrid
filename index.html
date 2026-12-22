@@ -25,7 +25,7 @@
         <span class="brand-name">SnapGrid</span>
       </a>
 
-      <form class="header-search" action="#gallery" method="get" role="search">
+      <div class="header-search" role="search">
         <label for="nav-search" class="sr-only">Search photos</label>
         <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
           <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2" />
@@ -37,25 +37,25 @@
           name="q"
           placeholder="Search high-resolution images"
         />
-      </form>
+      </div>
 
       <nav class="main-nav" aria-label="Primary navigation">
-        <a href="#top">Home</a>
+        <a href="index.html#home">Home</a>
         <a href="#gallery">Photos</a>
         <a href="#about">About</a>
         <a href="#authors">Authors</a>
         <a href="#contact">Contact</a>
         <span class="nav-divider" aria-hidden="true"></span>
         <a href="#contact" class="btn btn-outline nav-submit">Submit a photo</a>
-        <a href="#login" class="nav-login">Log in</a>
-        <a href="#signup" class="btn btn-primary nav-signup">Sign up</a>
+        <span class="nav-login" aria-label="Log in">Log in</span>
+        <span class="btn btn-primary nav-signup" aria-label="Sign up">Sign up</span>
       </nav>
     </div>
   </header>
 
   <main>
     <!-- Hero Section -->
-    <section class="hero" aria-label="Featured photography banner">
+    <section class="hero" id="home" aria-label="Featured photography banner">
       <img
         src="snapgrid-images/hero-mountains.jpg"
         alt="Misty alpine mountain peaks glowing at sunrise above a pine valley"
@@ -71,7 +71,7 @@
           creators around the world. Click any photo to inspect its full details.
         </p>
 
-        <form class="hero-search" action="#gallery" method="get" role="search">
+        <div class="hero-search" role="search">
           <label for="hero-search-input" class="sr-only">Search free high-resolution photos</label>
           <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
             <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2" />
@@ -83,100 +83,34 @@
             name="q"
             placeholder="Search mountains, architecture, coffee, ocean..."
           />
-          <button type="submit" class="btn btn-primary">Search</button>
-        </form>
+          <span class="btn btn-primary">Search</span>
+        </div>
 
         <div class="trending-tags" aria-label="Trending categories">
           <span>Trending:</span>
-          <a href="#gallery">Nature</a>
-          <a href="#gallery">Street</a>
-          <a href="#gallery">Architecture</a>
-          <a href="#gallery">Lifestyle</a>
-          <a href="#gallery">Minimal</a>
+          <span class="trending-link">Nature</span>
+          <span class="trending-link">Street</span>
+          <span class="trending-link">Architecture</span>
+          <span class="trending-link">Lifestyle</span>
+          <span class="trending-link">Minimal</span>
         </div>
       </div>
 
     </section>
 
-    <!-- Login & Signup Modals -->
-    <div id="login" class="modal" role="dialog" aria-modal="true" aria-labelledby="login-title">
-      <a href="#top" class="modal-backdrop" aria-label="Close modal"></a>
-      <div class="modal-card auth-card">
-        <a href="#top" class="modal-close" aria-label="Close login modal">&times;</a>
-        <div class="auth-header">
-          <svg class="brand-icon" viewBox="0 0 24 24" width="32" height="32" aria-hidden="true">
-            <rect x="2" y="2" width="20" height="20" rx="4" fill="#111111" />
-            <path d="M9 7h6v3H9zM6 12h3v3h6v-3h3v6H6z" fill="#ffffff" />
-          </svg>
-          <h3 id="login-title">Log in</h3>
-          <p>Welcome back to SnapGrid.</p>
-        </div>
-
-        <form class="auth-form" action="#top" method="post">
-          <div class="form-group">
-            <label for="login-email">Email address</label>
-            <input id="login-email" name="email" type="email" placeholder="you@example.com" required />
-          </div>
-          <div class="form-group">
-            <label for="login-password">Password</label>
-            <input id="login-password" name="password" type="password" placeholder="Enter your password" required />
-          </div>
-          <button type="submit" class="btn btn-primary btn-full">Log in</button>
-        </form>
-
-        <p class="auth-switch">
-          Don't have an account? <a href="#signup">Sign up</a>
-        </p>
-      </div>
-    </div>
-
-    <div id="signup" class="modal" role="dialog" aria-modal="true" aria-labelledby="signup-title">
-      <a href="#top" class="modal-backdrop" aria-label="Close modal"></a>
-      <div class="modal-card auth-card">
-        <a href="#top" class="modal-close" aria-label="Close sign up modal">&times;</a>
-        <div class="auth-header">
-          <svg class="brand-icon" viewBox="0 0 24 24" width="32" height="32" aria-hidden="true">
-            <rect x="2" y="2" width="20" height="20" rx="4" fill="#111111" />
-            <path d="M9 7h6v3H9zM6 12h3v3h6v-3h3v6H6z" fill="#ffffff" />
-          </svg>
-          <h3 id="signup-title">Join SnapGrid</h3>
-          <p>Create a free account to save and share photos.</p>
-        </div>
-
-        <form class="auth-form" action="#top" method="post">
-          <div class="form-group">
-            <label for="signup-name">Full name</label>
-            <input id="signup-name" name="name" type="text" placeholder="Your name" required />
-          </div>
-          <div class="form-group">
-            <label for="signup-email">Email address</label>
-            <input id="signup-email" name="email" type="email" placeholder="you@example.com" required />
-          </div>
-          <div class="form-group">
-            <label for="signup-password">Password</label>
-            <input id="signup-password" name="password" type="password" placeholder="Create a password" minlength="6" required />
-          </div>
-          <button type="submit" class="btn btn-primary btn-full">Sign up</button>
-        </form>
-
-        <p class="auth-switch">
-          Already have an account? <a href="#login">Log in</a>
-        </p>
-      </div>
-    </div>
 <!-- CATEGORY BAR, PHOTOS & PHOTO DETAIL MODALS-->
 
     <!-- Category Bar -->
     <div class="category-bar">
       <div class="container category-list" role="navigation" aria-label="Photo categories">
-        <a href="#gallery" class="category-link active">Editorial</a>
-        <a href="#gallery" class="category-link">Nature</a>
-        <a href="#gallery" class="category-link">Street</a>
-        <a href="#gallery" class="category-link">Architecture</a>
-        <a href="#gallery" class="category-link">Oceans</a>
-        <a href="#gallery" class="category-link">Desert</a>
-        <a href="#gallery" class="category-link">Minimal</a>
-        <a href="#gallery" class="category-link">Coffee</a>
+        <span class="category-link">Editorial</span>
+        <span class="category-link">Nature</span>
+        <span class="category-link">Street</span>
+        <span class="category-link">Architecture</span>
+        <span class="category-link">Oceans</span>
+        <span class="category-link">Desert</span>
+        <span class="category-link">Minimal</span>
+        <span class="category-link">Coffee</span>
       </div>
     </div>
 
@@ -187,7 +121,7 @@
           <div>
             <h2>Featured Photos</h2>
             <p class="section-lead">
-              Select any image to open its full preview, camera specs, dimensions, and license details.
+              Browse the curated collection and explore the photography shared by independent creators.
             </p>
           </div>
           <span class="badge-count">6 curated photographs</span>
@@ -196,17 +130,17 @@
         <div class="masonry-grid">
           <!-- Photo 1: Rainy Tokyo Street -->
           <article class="photo-card">
-            <a href="#photo-1" class="photo-link" aria-label="View details for Rainy Lantern Street">
+            <span class="photo-link" aria-label="Rainy Lantern Street">
               <img
                 src="snapgrid-images/photo-city.jpg"
                 alt="Quiet rainy street in Tokyo at blue hour with lantern reflections on wet pavement"
                 loading="lazy"
               />
-              <span class="photo-hover-label">View Details</span>
-            </a>
+              <span class="photo-hover-label">Featured Photo</span>
+            </span>
             <div class="photo-meta">
               <div class="photo-meta-top">
-                <h3 class="photo-title"><a href="#photo-1">Rainy Lantern Street</a></h3>
+                <h3 class="photo-title"><span>Rainy Lantern Street</span></h3>
                 <span class="photo-category">Street</span>
               </div>
               <p class="photo-author">By <a href="#authors">Kenji Sato</a> · Tokyo, Japan</p>
@@ -229,17 +163,17 @@
 
           <!-- Photo 2: Aerial Turquoise Ocean -->
           <article class="photo-card">
-            <a href="#photo-2" class="photo-link" aria-label="View details for Black Sand Tide">
+            <span class="photo-link" aria-label="Black Sand Tide">
               <img
                 src="snapgrid-images/photo-ocean.jpg"
                 alt="Aerial view of turquoise ocean waves foaming onto dark volcanic sand"
                 loading="lazy"
               />
-              <span class="photo-hover-label">View Details</span>
-            </a>
+              <span class="photo-hover-label">Featured Photo</span>
+            </span>
             <div class="photo-meta">
               <div class="photo-meta-top">
-                <h3 class="photo-title"><a href="#photo-2">Black Sand Tide</a></h3>
+                <h3 class="photo-title"><span>Black Sand Tide</span></h3>
                 <span class="photo-category">Nature</span>
               </div>
               <p class="photo-author">By <a href="#authors">Maya Patel</a> · Vik, Iceland</p>
@@ -262,17 +196,17 @@
 
           <!-- Photo 3: Minimalist Architecture -->
           <article class="photo-card">
-            <a href="#photo-3" class="photo-link" aria-label="View details for White Curve Pavilion">
+            <span class="photo-link" aria-label="White Curve Pavilion">
               <img
                 src="snapgrid-images/photo-architecture.jpg"
                 alt="Curved white modern concrete architecture against a deep blue sky"
                 loading="lazy"
               />
-              <span class="photo-hover-label">View Details</span>
-            </a>
+              <span class="photo-hover-label">Featured Photo</span>
+            </span>
             <div class="photo-meta">
               <div class="photo-meta-top">
-                <h3 class="photo-title"><a href="#photo-3">White Curve Pavilion</a></h3>
+                <h3 class="photo-title"><span>White Curve Pavilion</span></h3>
                 <span class="photo-category">Architecture</span>
               </div>
               <p class="photo-author">By <a href="#authors">Daniel Brooks</a> · Valencia, Spain</p>
@@ -295,17 +229,17 @@
 
           <!-- Photo 4: Morning Pour-Over Coffee -->
           <article class="photo-card">
-            <a href="#photo-4" class="photo-link" aria-label="View details for Morning Pour-Over">
+            <span class="photo-link" aria-label="Morning Pour-Over">
               <img
                 src="snapgrid-images/photo-coffee.jpg"
                 alt="Ceramic cup of pour-over coffee beside an open notebook on a sunlit oak table"
                 loading="lazy"
               />
-              <span class="photo-hover-label">View Details</span>
-            </a>
+              <span class="photo-hover-label">Featured Photo</span>
+            </span>
             <div class="photo-meta">
               <div class="photo-meta-top">
-                <h3 class="photo-title"><a href="#photo-4">Morning Pour-Over</a></h3>
+                <h3 class="photo-title"><span>Morning Pour-Over</span></h3>
                 <span class="photo-category">Lifestyle</span>
               </div>
               <p class="photo-author">By <a href="#authors">Clara Lind</a> · Copenhagen, Denmark</p>
@@ -328,17 +262,17 @@
 
           <!-- Photo 5: Misty Redwood Forest -->
           <article class="photo-card">
-            <a href="#photo-5" class="photo-link" aria-label="View details for Sunlit Redwood Fog">
+            <span class="photo-link" aria-label="Sunlit Redwood Fog">
               <img
                 src="snapgrid-images/photo-forest.jpg"
                 alt="Golden sunbeams piercing through tall redwood trees covered in morning fog"
                 loading="lazy"
               />
-              <span class="photo-hover-label">View Details</span>
-            </a>
+              <span class="photo-hover-label">Featured Photo</span>
+            </span>
             <div class="photo-meta">
               <div class="photo-meta-top">
-                <h3 class="photo-title"><a href="#photo-5">Sunlit Redwood Fog</a></h3>
+                <h3 class="photo-title"><span>Sunlit Redwood Fog</span></h3>
                 <span class="photo-category">Nature</span>
               </div>
               <p class="photo-author">By <a href="#authors">Clara Lind</a> · Oregon, USA</p>
@@ -361,17 +295,17 @@
 
           <!-- Photo 6: Desert Sand Dunes -->
           <article class="photo-card">
-            <a href="#photo-6" class="photo-link" aria-label="View details for Terracotta Dunes">
+            <span class="photo-link" aria-label="Terracotta Dunes">
               <img
                 src="snapgrid-images/photo-desert.jpg"
                 alt="Sweeping desert sand dunes at sunset with curved ridges and deep shadows"
                 loading="lazy"
               />
-              <span class="photo-hover-label">View Details</span>
-            </a>
+              <span class="photo-hover-label">Featured Photo</span>
+            </span>
             <div class="photo-meta">
               <div class="photo-meta-top">
-                <h3 class="photo-title"><a href="#photo-6">Terracotta Dunes</a></h3>
+                <h3 class="photo-title"><span>Terracotta Dunes</span></h3>
                 <span class="photo-category">Desert</span>
               </div>
               <p class="photo-author">By <a href="#authors">Maya Patel</a> · Sossusvlei, Namibia</p>
@@ -805,7 +739,7 @@
           <h4>Explore</h4>
           <ul>
             <li><a href="#gallery">Featured Photos</a></li>
-            <li><a href="#photo-hero">Photo of the Day</a></li>
+            <li><a href="#gallery">Photo of the Day</a></li>
             <li><a href="#authors">Authors</a></li>
             <li><a href="#gallery">Categories</a></li>
           </ul>

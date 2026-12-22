@@ -299,10 +299,12 @@ textarea {
   font-weight: 500;
   color: var(--text-muted);
   white-space: nowrap;
+  cursor: pointer;
 }
 
 .nav-signup {
   padding: 9px 16px;
+  cursor: pointer;
 }
 
 /* Hero Section */
@@ -409,14 +411,17 @@ textarea {
   color: rgba(255, 255, 255, 0.85);
 }
 
-.trending-tags a {
+.trending-tags a,
+.trending-tags .trending-link {
   color: #ffffff;
-  text-decoration: underline;
-  text-decoration-color: rgba(255, 255, 255, 0.45);
+  text-decoration: none;
   text-underline-offset: 3px;
+  cursor: pointer;
 }
 
-.trending-tags a:hover {
+.trending-tags a:hover,
+.trending-tags .trending-link:hover {
+  text-decoration: underline;
   text-decoration-color: #ffffff;
 }
 
@@ -507,6 +512,7 @@ textarea {
   font-size: 0.9rem;
   color: var(--text-muted);
   white-space: nowrap;
+  cursor: pointer;
   padding-bottom: 4px;
   border-bottom: 2px solid transparent;
   transition: color 0.2s ease, border-color 0.2s ease;
