@@ -12,32 +12,13 @@
 </head>
 <body>
 
-  <!-- HEADER, HERO SECTION, LOGIN & SIGNUP MODALS -->
-
   <!-- Header -->
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="SnapGrid home">
-        <svg class="brand-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
-          <rect x="2" y="2" width="20" height="20" rx="4" fill="#111111" />
-          <path d="M9 7h6v3H9zM6 12h3v3h6v-3h3v6H6z" fill="#ffffff" />
-        </svg>
+        <img class="brand-icon" src="snapgrid-images/snapgrid-logo.jpeg" width="24" height="24" alt="" />
         <span class="brand-name">SnapGrid</span>
       </a>
-
-      <div class="header-search" role="search">
-        <label for="nav-search" class="sr-only">Search photos</label>
-        <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
-          <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2" />
-          <line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-        </svg>
-        <input
-          id="nav-search"
-          type="search"
-          name="q"
-          placeholder="Search high-resolution images"
-        />
-      </div>
 
       <nav class="main-nav" aria-label="Primary navigation">
         <a href="index.html#home">Home</a>
@@ -97,8 +78,6 @@
       </div>
 
     </section>
-
-<!-- CATEGORY BAR, PHOTOS & PHOTO DETAIL MODALS-->
 
     <!-- Category Bar -->
     <div class="category-bar">
@@ -328,217 +307,7 @@
         </div>
       </div>
     </section>
-
-    <!-- Photo detail modals -->
-    <div id="photo-hero" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-hero">
-      <a href="#gallery" class="modal-backdrop" aria-label="Close modal"></a>
-      <div class="modal-card">
-        <a href="#gallery" class="modal-close" aria-label="Close photo details">&times;</a>
-        <div class="modal-media">
-          <img src="snapgrid-images/hero-mountains.jpg" alt="Misty alpine mountain peaks at sunrise" />
-        </div>
-        <div class="modal-body">
-          <p class="modal-tag">Photo of the Day · Landscape</p>
-          <h3 id="modal-title-hero">Alpine Sunrise</h3>
-          <p class="modal-author">By <strong>Clara Lind</strong> · Dolomites, Italy</p>
-          <p class="modal-desc">
-            First golden light spilling over jagged alpine peaks while low valley fog still softens the pine forest below.
-          </p>
-          <dl class="exif-grid">
-            <div><dt>Camera</dt><dd>Nikon Z7 II</dd></div>
-            <div><dt>Lens</dt><dd>24–70mm f/2.8</dd></div>
-            <div><dt>Aperture</dt><dd>f/8.0</dd></div>
-            <div><dt>Shutter</dt><dd>1/160 s</dd></div>
-            <div><dt>ISO</dt><dd>100</dd></div>
-            <div><dt>Dimensions</dt><dd>1344 × 756 px</dd></div>
-          </dl>
-          <div class="modal-actions">
-            <span class="license-note">Free to use under the SnapGrid License</span>
-            <a href="snapgrid-images/hero-mountains.jpg" download class="btn btn-primary">Download JPG</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div id="photo-1" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-1">
-      <a href="#gallery" class="modal-backdrop" aria-label="Close modal"></a>
-      <div class="modal-card">
-        <a href="#gallery" class="modal-close" aria-label="Close photo details">&times;</a>
-        <div class="modal-media">
-          <img src="snapgrid-images/photo-city.jpg" alt="Quiet rainy street in Tokyo at blue hour" />
-        </div>
-        <div class="modal-body">
-          <p class="modal-tag">Street · Night</p>
-          <h3 id="modal-title-1">Rainy Lantern Street</h3>
-          <p class="modal-author">By <strong>Kenji Sato</strong> · Tokyo, Japan</p>
-          <p class="modal-desc">
-            Captured right after an evening downpour as warm paper lanterns reflected cleanly along the narrow cobblestone alley.
-          </p>
-          <dl class="exif-grid">
-            <div><dt>Camera</dt><dd>Sony A7 IV</dd></div>
-            <div><dt>Lens</dt><dd>35mm f/1.4 GM</dd></div>
-            <div><dt>Aperture</dt><dd>f/2.0</dd></div>
-            <div><dt>Shutter</dt><dd>1/80 s</dd></div>
-            <div><dt>ISO</dt><dd>800</dd></div>
-            <div><dt>Dimensions</dt><dd>1152 × 864 px</dd></div>
-          </dl>
-          <div class="modal-actions">
-            <span class="license-note">Free to use under the SnapGrid License</span>
-            <a href="snapgrid-images/photo-city.jpg" download class="btn btn-primary">Download JPG</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div id="photo-2" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-2">
-      <a href="#gallery" class="modal-backdrop" aria-label="Close modal"></a>
-      <div class="modal-card">
-        <a href="#gallery" class="modal-close" aria-label="Close photo details">&times;</a>
-        <div class="modal-media">
-          <img src="snapgrid-images/photo-ocean.jpg" alt="Aerial view of turquoise ocean waves on black sand" />
-        </div>
-        <div class="modal-body">
-          <p class="modal-tag">Nature · Aerial</p>
-          <h3 id="modal-title-2">Black Sand Tide</h3>
-          <p class="modal-author">By <strong>Maya Patel</strong> · Vik, Iceland</p>
-          <p class="modal-desc">
-            Top-down drone frame highlighting the quiet contrast between lacy sea foam, clear turquoise water, and dark basalt sand.
-          </p>
-          <dl class="exif-grid">
-            <div><dt>Camera</dt><dd>DJI Mavic 3</dd></div>
-            <div><dt>Lens</dt><dd>24mm Equiv.</dd></div>
-            <div><dt>Aperture</dt><dd>f/5.6</dd></div>
-            <div><dt>Shutter</dt><dd>1/400 s</dd></div>
-            <div><dt>ISO</dt><dd>100</dd></div>
-            <div><dt>Dimensions</dt><dd>864 × 1152 px</dd></div>
-          </dl>
-          <div class="modal-actions">
-            <span class="license-note">Free to use under the SnapGrid License</span>
-            <a href="snapgrid-images/photo-ocean.jpg" download class="btn btn-primary">Download JPG</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div id="photo-3" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-3">
-      <a href="#gallery" class="modal-backdrop" aria-label="Close modal"></a>
-      <div class="modal-card">
-        <a href="#gallery" class="modal-close" aria-label="Close photo details">&times;</a>
-        <div class="modal-media">
-          <img src="snapgrid-images/photo-architecture.jpg" alt="Minimalist curved white architecture against blue sky" />
-        </div>
-        <div class="modal-body">
-          <p class="modal-tag">Architecture · Minimal</p>
-          <h3 id="modal-title-3">White Curve Pavilion</h3>
-          <p class="modal-author">By <strong>Daniel Brooks</strong> · Valencia, Spain</p>
-          <p class="modal-desc">
-            Clean midday light carving sharp shadows across smooth concrete curves against an uninterrupted Mediterranean sky.
-          </p>
-          <dl class="exif-grid">
-            <div><dt>Camera</dt><dd>Canon EOS R5</dd></div>
-            <div><dt>Lens</dt><dd>50mm f/1.8</dd></div>
-            <div><dt>Aperture</dt><dd>f/9.0</dd></div>
-            <div><dt>Shutter</dt><dd>1/1000 s</dd></div>
-            <div><dt>ISO</dt><dd>100</dd></div>
-            <div><dt>Dimensions</dt><dd>864 × 1152 px</dd></div>
-          </dl>
-          <div class="modal-actions">
-            <span class="license-note">Free to use under the SnapGrid License</span>
-            <a href="snapgrid-images/photo-architecture.jpg" download class="btn btn-primary">Download JPG</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div id="photo-4" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-4">
-      <a href="#gallery" class="modal-backdrop" aria-label="Close modal"></a>
-      <div class="modal-card">
-        <a href="#gallery" class="modal-close" aria-label="Close photo details">&times;</a>
-        <div class="modal-media">
-          <img src="snapgrid-images/photo-coffee.jpg" alt="Ceramic pour-over coffee beside notebook on oak table" />
-        </div>
-        <div class="modal-body">
-          <p class="modal-tag">Lifestyle · Minimal</p>
-          <h3 id="modal-title-4">Morning Pour-Over</h3>
-          <p class="modal-author">By <strong>Clara Lind</strong> · Copenhagen, Denmark</p>
-          <p class="modal-desc">
-            A calm Sunday morning desk setup lit by soft window shadows, pairing handmade stoneware with a blank paper journal.
-          </p>
-          <dl class="exif-grid">
-            <div><dt>Camera</dt><dd>Fujifilm X-T5</dd></div>
-            <div><dt>Lens</dt><dd>35mm f/2</dd></div>
-            <div><dt>Aperture</dt><dd>f/4.0</dd></div>
-            <div><dt>Shutter</dt><dd>1/125 s</dd></div>
-            <div><dt>ISO</dt><dd>250</dd></div>
-            <div><dt>Dimensions</dt><dd>1024 × 1024 px</dd></div>
-          </dl>
-          <div class="modal-actions">
-            <span class="license-note">Free to use under the SnapGrid License</span>
-            <a href="snapgrid-images/photo-coffee.jpg" download class="btn btn-primary">Download JPG</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div id="photo-5" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-5">
-      <a href="#gallery" class="modal-backdrop" aria-label="Close modal"></a>
-      <div class="modal-card">
-        <a href="#gallery" class="modal-close" aria-label="Close photo details">&times;</a>
-        <div class="modal-media">
-          <img src="snapgrid-images/photo-forest.jpg" alt="Sunbeams piercing through foggy redwood forest" />
-        </div>
-        <div class="modal-body">
-          <p class="modal-tag">Nature · Forest</p>
-          <h3 id="modal-title-5">Sunlit Redwood Fog</h3>
-          <p class="modal-author">By <strong>Clara Lind</strong> · Oregon, USA</p>
-          <p class="modal-desc">
-            Early morning mist drifting between ancient coastal redwoods, catching warm shafts of sunlight above a carpet of ferns.
-          </p>
-          <dl class="exif-grid">
-            <div><dt>Camera</dt><dd>Nikon Z7 II</dd></div>
-            <div><dt>Lens</dt><dd>24–70mm f/4</dd></div>
-            <div><dt>Aperture</dt><dd>f/6.3</dd></div>
-            <div><dt>Shutter</dt><dd>1/100 s</dd></div>
-            <div><dt>ISO</dt><dd>200</dd></div>
-            <div><dt>Dimensions</dt><dd>1152 × 864 px</dd></div>
-          </dl>
-          <div class="modal-actions">
-            <span class="license-note">Free to use under the SnapGrid License</span>
-            <a href="snapgrid-images/photo-forest.jpg" download class="btn btn-primary">Download JPG</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div id="photo-6" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-6">
-      <a href="#gallery" class="modal-backdrop" aria-label="Close modal"></a>
-      <div class="modal-card">
-        <a href="#gallery" class="modal-close" aria-label="Close photo details">&times;</a>
-        <div class="modal-media">
-          <img src="snapgrid-images/photo-desert.jpg" alt="Desert sand dunes at sunset with curved ridges" />
-        </div>
-        <div class="modal-body">
-          <p class="modal-tag">Desert · Landscape</p>
-          <h3 id="modal-title-6">Terracotta Dunes</h3>
-          <p class="modal-author">By <strong>Maya Patel</strong> · Sossusvlei, Namibia</p>
-          <p class="modal-desc">
-            Low late-afternoon light splitting towering dunes cleanly into glowing terracotta slopes and cool violet shadows.
-          </p>
-          <dl class="exif-grid">
-            <div><dt>Camera</dt><dd>Sony A7R V</dd></div>
-            <div><dt>Lens</dt><dd>70–200mm f/4</dd></div>
-            <div><dt>Aperture</dt><dd>f/8.0</dd></div>
-            <div><dt>Shutter</dt><dd>1/500 s</dd></div>
-            <div><dt>ISO</dt><dd>125</dd></div>
-            <div><dt>Dimensions</dt><dd>1152 × 864 px</dd></div>
-          </dl>
-          <div class="modal-actions">
-            <span class="license-note">Free to use under the SnapGrid License</span>
-            <a href="snapgrid-images/photo-desert.jpg" download class="btn btn-primary">Download JPG</a>
-          </div>
-        </div>
-      </div>
-    </div>
+    
     <!-- ABOUT SECTION -->
     <section class="section about-section" id="about">
       <div class="container">
@@ -553,7 +322,7 @@
             </p>
             <p>
               SnapGrid is a simple, community-driven photography library inspired by
-              Unsplash. Every image is curated for clarity, honesty, and natural light —
+              Unsplash. Every image is curated for clarity, honesty, and natural light
               free to download and use in personal or commercial projects.
             </p>
           </div>
@@ -579,8 +348,6 @@
         </div>
       </div>
     </section>
-
-<!-- AUTHORS, CONTACT & FOOTER -->
 
     <!-- Authors Section -->
     <section class="section authors-section" id="authors">
@@ -724,10 +491,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="#top" class="brand">
-            <svg class="brand-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
-              <rect x="2" y="2" width="20" height="20" rx="4" fill="#111111" />
-              <path d="M9 7h6v3H9zM6 12h3v3h6v-3h3v6H6z" fill="#ffffff" />
-            </svg>
+            <img class="brand-icon" src="snapgrid-images/snapgrid-logo.jpeg" width="22" height="22" alt="" />
             <span class="brand-name">SnapGrid</span>
           </a>
           <p>
